@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Véranne Aromatherapy — Find Your Calm</title>
+    <meta
+      name="description"
+      content="Aplikasi aromatherapy dan relaksasi harian Véranne untuk Gen Z & Young Adults dengan rekomendasi personal, katalog produk, jurnal mood, dan pengingat rutinitas."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <!-- Top Navigation Bar (Tablet & Desktop >= 768px) -->
+      <header class="desktop-header">
+        <div class="container desktop-header-inner">
+          <button
+            type="button"
+            class="brand-logo-btn"
+            data-nav="home"
+            aria-label="Véranne Aromatherapy Beranda"
+          >
+            <img
+              src="logo.png"
+              alt="Véranne Aromatherapy"
+              class="brand-logo-img desktop-logo-img"
+            />
+          </button>
+
+          <nav class="desktop-nav" aria-label="Navigasi desktop">
+            <button type="button" class="desktop-nav-link is-active" data-nav="home">
+              Home
+            </button>
+            <button type="button" class="desktop-nav-link" data-nav="shop">
+              Shop
+            </button>
+            <button type="button" class="desktop-nav-link" data-nav="journal">
+              Journal
+            </button>
+            <button type="button" class="desktop-nav-link" data-nav="profile">
+              Profile
+            </button>
+          </nav>
+
+          <div class="desktop-actions">
+            <button
+              type="button"
+              id="desktop-notif-btn"
+              class="icon-circle-btn"
+              aria-label="Buka notifikasi dan promo"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" class="icon-24" aria-hidden="true">
+                <path
+                  d="M12 2.5a1.5 1.5 0 0 0-1.5 1.5v.44A6.5 6.5 0 0 0 5.5 10.75V15l-1.65 2.2A1 1 0 0 0 4.65 18.8h14.7a1 1 0 0 0 .8-1.6L18.5 15v-4.25a6.5 6.5 0 0 0-5-6.31V4A1.5 1.5 0 0 0 12 2.5Zm-2.5 17.5a2.5 2.5 0 0 0 5 0h-5Z"
+                />
+              </svg>
+              <span id="desktop-notif-badge" class="badge-count hidden">0</span>
+            </button>
+
+            <button type="button" id="desktop-cart-btn" class="cart-pill-btn">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="icon-16"
+                aria-hidden="true"
+              >
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                <path d="M3 6h18" />
+                <path d="M16 10a4 4 0 0 1-8 0" />
+              </svg>
+              <span>Keranjang</span>
+              <span id="desktop-cart-count" class="tabular-nums">(0)</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Dynamic Content -->
+      <main id="app-main" class="app-main"></main>
+
+      <!-- Desktop Footer -->
+      <footer class="desktop-footer">
+        <div class="container desktop-footer-inner">
+          <p>© 2026 Véranne Aromatherapy · Relaksasi &amp; Kesehatan Mental</p>
+          <div class="footer-links">
+            <button type="button" data-nav="shop">Katalog Aroma</button>
+            <button type="button" data-nav="journal">Jurnal &amp; Rutinitas</button>
+            <button type="button" data-nav="profile">Profil Saya</button>
+          </div>
+        </div>
+      </footer>
+
+      <!-- Mobile Bottom Navigation Bar (< 768px) -->
+      <nav id="mobile-bottom-nav" class="mobile-bottom-nav" aria-label="Navigasi utama mobile">
+        <button
+          type="button"
+          class="mobile-tab-btn is-active"
+          data-nav="home"
+          aria-current="page"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" class="icon-25" aria-hidden="true">
+            <path
+              d="M12 3.2a1 1 0 0 1 .67.26l8.5 7.7a1 1 0 0 1-.67 1.74H19v7.1a1 1 0 0 1-1 1h-4v-5.5a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1V21H6a1 1 0 0 1-1-1v-7.1H3.5a1 1 0 0 1-.67-1.74l8.5-7.7A1 1 0 0 1 12 3.2Z"
+            />
+          </svg>
+          <span>Home</span>
+        </button>
+
+        <button type="button" class="mobile-tab-btn" data-nav="shop">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="icon-25" aria-hidden="true">
+            <path
+              d="M2.5 4a1 1 0 0 1 1-1h2.2a1 1 0 0 1 .96.73L7.3 6H20a1 1 0 0 1 .97 1.24l-1.5 6a1 1 0 0 1-.97.76H8.8l.35 1.3a.5.5 0 0 0 .48.37H18.5a1 1 0 1 1 0 2H9.63a2.5 2.5 0 0 1-2.42-1.88L4.94 5H3.5a1 1 0 0 1-1-1Zm6.5 15.5a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5Zm9 0a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5Z"
+            />
+          </svg>
+          <span>Shop</span>
+        </button>
+
+        <button type="button" class="mobile-tab-btn" data-nav="journal">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="icon-25" aria-hidden="true">
+            <path
+              d="M3.5 4.5A1.5 1.5 0 0 1 5 3c2.4 0 4.67.62 6.25 1.72V19.6C9.63 18.67 7.45 18 5 18a1.5 1.5 0 0 1-1.5-1.5v-12Zm9.25.22C14.33 3.62 16.6 3 19 3a1.5 1.5 0 0 1 1.5 1.5v12A1.5 1.5 0 0 1 19 18c-2.45 0-4.63.67-6.25 1.6V4.72Z"
+            />
+          </svg>
+          <span>Journal</span>
+        </button>
+
+        <button type="button" class="mobile-tab-btn" data-nav="profile">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="icon-25" aria-hidden="true">
+            <path
+              d="M12 3a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Zm-7.5 15.5c0-3.1 3.36-5 7.5-5s7.5 1.9 7.5 5a1.5 1.5 0 0 1-1.5 1.5H6a1.5 1.5 0 0 1-1.5-1.5Z"
+            />
+          </svg>
+          <span>Profile</span>
+        </button>
+      </nav>
+
+      <!-- Notification Modal / Bottom Sheet -->
+      <div
+        id="notif-modal"
+        class="modal-backdrop hidden"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Notifikasi dan promo Véranne"
+      >
+        <div class="modal-sheet">
+          <div class="sheet-handle"></div>
+          <div class="sheet-header">
+            <div class="sheet-title-wrap">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="icon-20" aria-hidden="true">
+                <path
+                  d="M12 2.5a1.5 1.5 0 0 0-1.5 1.5v.44A6.5 6.5 0 0 0 5.5 10.75V15l-1.65 2.2A1 1 0 0 0 4.65 18.8h14.7a1 1 0 0 0 .8-1.6L18.5 15v-4.25a6.5 6.5 0 0 0-5-6.31V4A1.5 1.5 0 0 0 12 2.5Zm-2.5 17.5a2.5 2.5 0 0 0 5 0h-5Z"
+                />
+              </svg>
+              <h2 class="font-display sheet-title">Informasi &amp; Promo</h2>
+            </div>
+            <div class="sheet-actions">
+              <button type="button" id="mark-all-read-btn" class="text-link-btn">
+                Tandai dibaca
+              </button>
+              <button
+                type="button"
+                id="close-notif-btn"
+                class="close-circle-btn"
+                aria-label="Tutup notifikasi"
+              >
+                ✕
+              </button>
+            </div>
+          </div>
+          <div id="notif-list" class="notif-list"></div>
+        </div>
+      </div>
+
+      <!-- Toast Feedback -->
+      <div id="toast" class="toast hidden" role="status" aria-live="polite">
+        <span id="toast-message" class="toast-message"></span>
+        <button type="button" id="toast-action" class="toast-action hidden">Lihat</button>
+      </div>
+    </div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
